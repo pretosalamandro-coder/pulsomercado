@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pretosalamandro-coder.github.io/pulso.mercados/sitemap.xml
